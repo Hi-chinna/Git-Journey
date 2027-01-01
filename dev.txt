@@ -1,3 +1,1 @@
-"This is a development file"
-
-Language = "python"
+"This is a development test"
