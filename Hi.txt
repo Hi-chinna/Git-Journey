@@ -1,10 +1,11 @@
 "Hi how are you man"
 ?????/////
->>>>>>> origin/development
-Best days are coming be good
 hey wassup 
 hello dea
-'''I am super great
+Best days are coming be super
+hey wassup 
+hello dea
+'''I am super execellent
 2lines added done b
 
 
